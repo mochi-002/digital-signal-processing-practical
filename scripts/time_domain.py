@@ -55,6 +55,10 @@ def advance(indices: list, k: int):
     return [idx - k for idx in indices]
 
 
+def remove_shift(indices: list, k: int):
+    return [idx - k for idx in indices]
+
+
 def remove_dc_component(signal: list):
     signal = np.asarray(signal)
     return signal - np.mean(signal)
